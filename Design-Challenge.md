@@ -22,14 +22,14 @@ Opdrachtgever: Nederlandse Vereniging voor Kindergeneeskunde
 
 **Semester 1 - Static Web**
 
-| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
 | ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
-| ... | [Sprint 8](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
 
