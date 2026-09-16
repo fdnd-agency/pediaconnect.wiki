@@ -10,9 +10,8 @@ Opdrachtgever: Nederlandse Vereniging voor Kindergeneeskunde
 ## Resources
 
 ### Design
-
-[Design Rationale](...)  
-[Figma design](...)  
+ 
+[Figma design](https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=320-16594&t=QovVcmvhKWFX7W6k-0)  
 
 ### Content 
 
