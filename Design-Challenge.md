@@ -8,7 +8,7 @@ De aanleiding voor dit project ontstond vanuit een groep kinderartsen aangeslote
 Op basis van eerder vooronderzoek en vier bestaande concepten uit de PILOT Buitenruimte 2025–2026 bij CMD is binnen
 CMD afstudeerproject van Idelene Martis een nieuw concept ontwikkeld waarin gebruiksvriendelijkheid, professionele betrouwbaarheid, netwerkverbreding en laagdrempelige interactie centraal staan.
 
-**Design challenge: ontwikkel de PediaConnect website voor de Nederlandse Vereniging voor Kindergeneeskunde**
+**Design challenge: ontwikkel het PediaConnect web platform voor de Nederlandse Vereniging voor Kindergeneeskunde**
 
 ## Resources
 
