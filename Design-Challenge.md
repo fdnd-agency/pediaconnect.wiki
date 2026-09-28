@@ -26,12 +26,11 @@ CMD afstudeerproject van Idelene Martis een nieuw concept ontwikkeld waarin gebr
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
+| Chahed | [Sprint 2](https://github.com/Chahedddd/the-client-website) | ... | ... | ... |
+| David | [Sprint 2](https://github.com/davidoo379/the-client-website) | ... | ... | ... |
+| Rick | [Sprint 2](https://github.com/Rickd377/the-client-website) | ... | ... | ... |
+| Sam | [Sprint 2](https://github.com/SambalSamss/the-client-website) | ... | ... | ... |
+| Savannah | [Sprint 2](https://github.com/savannahvdheld/the-client-website) | ... | ... | ... |
+| Wesley | [Sprint 2](https://github.com/toonicwesley/the-client-website) | ... | ... | ... |
+| Xin | [Sprint 2](https://github.com/XinJuliette/the-client-website) | ... | ... | ... |
 
