@@ -12,14 +12,13 @@ CMD afstudeerproject van Idelene Martis een nieuw concept ontwikkeld waarin gebr
 **Design challenge: ontwikkel het PediaConnect web platform voor de Nederlandse Vereniging voor Kindergeneeskunde**
 
 ### Feature wishlist prio 1
-* Profiel aanmaken met bestaande website vragen (naam, leeftijd, functie, onderzoek type, specialisme, onderzoek onderwerp, LinkedIn, e-mail, Profielfoto, biografie)
+* Profiel aanmaken met bestaande website vragen (naam, leeftijd, functie, onderzoek type, specialisme, onderzoek onderwerp, LinkedIn, e-mail, profielfoto, biografie, interesse)
 * Zoek en/of filterfunctie op:
   * Functie
   * Onderzoek type
   * Onderzoeksonderwerp (via MeSH-termen)
   * (Sub)specialisme
   * Interesse in samenwerking, waarbij onderscheid wordt gemaakt tussen: 1) actief op zoek naar samenwerkingspartners binnen een concreet project, 2) openstaan voor een nieuwe samenwerking
-
 
 ## Resources
 
